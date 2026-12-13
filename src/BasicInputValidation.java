@@ -1,6 +1,6 @@
 // Group: Fantastic Ninja Turtles
 // Members: Cassandra Faith A. Ebcas, Marc Cabanlas, Avril Celesios,
-//          Aubrey Gel Patindol, Hannah Tabuan
+//          Auvrey Gel Patindol, Hannah Tabuan
 // Section: IT2R6
 // Part: Basic Input Validation
 //
